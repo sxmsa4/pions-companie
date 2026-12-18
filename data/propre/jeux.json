@@ -1,0 +1,1931 @@
+[
+  {
+    "jeu_id": 20,
+    "nom": "Le Grand Bluff",
+    "editeur": "Éditions Sablier",
+    "annee": 2015,
+    "categories": [
+      "Ambiance",
+      "Cartes"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "4-12",
+    "duree_partie": 15,
+    "date_ajout": "2023-11-06"
+  },
+  {
+    "jeu_id": 86,
+    "nom": "Le Potager de Lili",
+    "editeur": "Kraken Jeux",
+    "annee": 2013,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2025-01-13"
+  },
+  {
+    "jeu_id": 26,
+    "nom": "Équilibre",
+    "editeur": "Maison Brelan",
+    "annee": 2016,
+    "categories": [
+      "Adresse",
+      "Ambiance"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2022-02-03"
+  },
+  {
+    "jeu_id": 70,
+    "nom": "Château de cartes géant",
+    "editeur": "Hibou Joueur",
+    "annee": 2024,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-4",
+    "duree_partie": 10,
+    "date_ajout": "2024-06-13"
+  },
+  {
+    "jeu_id": 126,
+    "nom": "Le Cube",
+    "editeur": "Ludiflor",
+    "annee": 2023,
+    "categories": [
+      "Réflexion",
+      "Mots"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "1-4",
+    "duree_partie": 35,
+    "date_ajout": "2024-05-26"
+  },
+  {
+    "jeu_id": 92,
+    "nom": "L'Inspecteur Lebrun",
+    "editeur": "Atelier Dédale",
+    "annee": 2016,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-6",
+    "duree_partie": 45,
+    "date_ajout": "2019-10-09"
+  },
+  {
+    "jeu_id": 39,
+    "nom": "Tour penchée",
+    "editeur": "Tours & Détours",
+    "annee": 2007,
+    "categories": [
+      "Adresse",
+      "Famille"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "2-6",
+    "duree_partie": 20,
+    "date_ajout": "2023-11-13"
+  },
+  {
+    "jeu_id": 93,
+    "nom": "Tous pour un",
+    "editeur": "Tours & Détours",
+    "annee": 2019,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "2-5",
+    "duree_partie": 55,
+    "date_ajout": "2020-09-11"
+  },
+  {
+    "jeu_id": 111,
+    "nom": "Rires et gages",
+    "editeur": "Éditions Sablier",
+    "annee": 2019,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "4-10",
+    "duree_partie": 20,
+    "date_ajout": "2026-05-20"
+  },
+  {
+    "jeu_id": 119,
+    "nom": "Le Joker",
+    "editeur": "Petit Pion",
+    "annee": 2020,
+    "categories": [
+      "Cartes"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-4",
+    "duree_partie": 25,
+    "date_ajout": "2020-11-03"
+  },
+  {
+    "jeu_id": 127,
+    "nom": "Contrepèterie",
+    "editeur": "Tours & Détours",
+    "annee": 2011,
+    "categories": [
+      "Mots",
+      "Ambiance"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "3-8",
+    "duree_partie": 15,
+    "date_ajout": "2026-07-29"
+  },
+  {
+    "jeu_id": 128,
+    "nom": "Qui ment ?",
+    "editeur": "Hibou Joueur",
+    "annee": 2017,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "4-12",
+    "duree_partie": 25,
+    "date_ajout": "2020-10-07"
+  },
+  {
+    "jeu_id": 53,
+    "nom": "Les Bâtisseurs de ponts",
+    "editeur": "Tours & Détours",
+    "annee": 2019,
+    "categories": [
+      "Famille",
+      "Cartes"
+    ],
+    "age_min": 7,
+    "nb_joueurs": "2-6",
+    "duree_partie": 40,
+    "date_ajout": "2019-09-14"
+  },
+  {
+    "jeu_id": 96,
+    "nom": "Fou rire",
+    "editeur": "Hibou Joueur",
+    "annee": 2014,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "4-12",
+    "duree_partie": 25,
+    "date_ajout": "2020-11-07"
+  },
+  {
+    "jeu_id": 59,
+    "nom": "Échiquier des mers",
+    "editeur": "Maison Brelan",
+    "annee": 2024,
+    "categories": [
+      "Stratégie",
+      "Gestion"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-5",
+    "duree_partie": 135,
+    "date_ajout": "2024-01-02"
+  },
+  {
+    "jeu_id": 4,
+    "nom": "Agent double",
+    "editeur": "Kraken Jeux",
+    "annee": 2020,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "3-6",
+    "duree_partie": 65,
+    "date_ajout": "2022-08-05"
+  },
+  {
+    "jeu_id": 62,
+    "nom": "Le Dossier 47",
+    "editeur": "Petit Pion",
+    "annee": 2011,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "3-6",
+    "duree_partie": null,
+    "date_ajout": "2025-06-20"
+  },
+  {
+    "jeu_id": 10,
+    "nom": "Funambules",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2022,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "2-4",
+    "duree_partie": 10,
+    "date_ajout": "2022-03-26"
+  },
+  {
+    "jeu_id": 145,
+    "nom": "LA FERME DE PAPI",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2020,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-4",
+    "duree_partie": 10,
+    "date_ajout": "2026-09-27"
+  },
+  {
+    "jeu_id": 6,
+    "nom": "Cri de guerre",
+    "editeur": "Hibou Joueur",
+    "annee": 2021,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "4-12",
+    "duree_partie": 20,
+    "date_ajout": "2024-05-24"
+  },
+  {
+    "jeu_id": 5,
+    "nom": "Conquête du Nord",
+    "editeur": "Éditions Sablier",
+    "annee": 2008,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "2-5",
+    "duree_partie": 65,
+    "date_ajout": "2019-12-26"
+  },
+  {
+    "jeu_id": 65,
+    "nom": "Petit Ours au marché",
+    "editeur": "Petit Pion",
+    "annee": 2021,
+    "categories": [
+      "Enfants",
+      "Coopératif"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-6",
+    "duree_partie": 10,
+    "date_ajout": "2023-06-28"
+  },
+  {
+    "jeu_id": 130,
+    "nom": "Atout cœur",
+    "editeur": "Éditions Sablier",
+    "annee": 2013,
+    "categories": [
+      "Cartes"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-4",
+    "duree_partie": 30,
+    "date_ajout": "2020-03-19"
+  },
+  {
+    "jeu_id": 73,
+    "nom": "Le Petit Train",
+    "editeur": "Tours & Détours",
+    "annee": 2010,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 3,
+    "nb_joueurs": "2-4",
+    "duree_partie": 15,
+    "date_ajout": "2025-11-26"
+  },
+  {
+    "jeu_id": 25,
+    "nom": "Rimes et cie",
+    "editeur": "Maison Brelan",
+    "annee": 2021,
+    "categories": [
+      "Mots",
+      "Ambiance"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-6",
+    "duree_partie": 25,
+    "date_ajout": "2025-09-10"
+  },
+  {
+    "jeu_id": 106,
+    "nom": "Lapins farceurs",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2019,
+    "categories": [
+      "Enfants",
+      "Coopératif"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-4",
+    "duree_partie": 15,
+    "date_ajout": "2021-11-20"
+  },
+  {
+    "jeu_id": 99,
+    "nom": "Usines et vapeur",
+    "editeur": "Éditions Sablier",
+    "annee": 2021,
+    "categories": [
+      "Gestion",
+      "Stratégie"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-4",
+    "duree_partie": 120,
+    "date_ajout": "2021-04-07"
+  },
+  {
+    "jeu_id": 48,
+    "nom": "L'Ordre du Corbeau",
+    "editeur": "Atelier Dédale",
+    "annee": 2021,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-2",
+    "duree_partie": 115,
+    "date_ajout": "2021-04-22"
+  },
+  {
+    "jeu_id": 139,
+    "nom": "Faux témoin",
+    "editeur": "Petit Pion",
+    "annee": 2016,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-6",
+    "duree_partie": 30,
+    "date_ajout": "2026-05-09"
+  },
+  {
+    "jeu_id": 134,
+    "nom": "Mimes en folie",
+    "editeur": "Atelier Dédale",
+    "annee": 2001,
+    "categories": [
+      "Ambiance",
+      "Mots"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "4-10",
+    "duree_partie": 15,
+    "date_ajout": "2023-02-04"
+  },
+  {
+    "jeu_id": 123,
+    "nom": "La Cité marchande",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2021,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-4",
+    "duree_partie": 70,
+    "date_ajout": "2022-09-17"
+  },
+  {
+    "jeu_id": 57,
+    "nom": "Les Trois Couronnes",
+    "editeur": "Tours & Détours",
+    "annee": null,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-5",
+    "duree_partie": 115,
+    "date_ajout": "2021-11-18"
+  },
+  {
+    "jeu_id": 122,
+    "nom": "Expédition polaire",
+    "editeur": "Ludiflor",
+    "annee": 2025,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "1-4",
+    "duree_partie": 60,
+    "date_ajout": "2025-04-09"
+  },
+  {
+    "jeu_id": 138,
+    "nom": "Bavardages",
+    "editeur": "Petit Pion",
+    "annee": 2015,
+    "categories": [
+      "Mots"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "3-8",
+    "duree_partie": 15,
+    "date_ajout": "2020-11-13"
+  },
+  {
+    "jeu_id": 121,
+    "nom": "Les Arpenteurs",
+    "editeur": "Maison Brelan",
+    "annee": 2012,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "1-4",
+    "duree_partie": 175,
+    "date_ajout": "2020-07-04"
+  },
+  {
+    "jeu_id": 8,
+    "nom": "Empires de sable",
+    "editeur": "Tours & Détours",
+    "annee": 2011,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-2",
+    "duree_partie": null,
+    "date_ajout": "2019-05-23"
+  },
+  {
+    "jeu_id": 66,
+    "nom": "Pirates, trésors et compagnie",
+    "editeur": "Hibou Joueur",
+    "annee": 2017,
+    "categories": [
+      "Famille",
+      "Adresse"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "3-6",
+    "duree_partie": 45,
+    "date_ajout": "2019-05-17"
+  },
+  {
+    "jeu_id": 98,
+    "nom": "Dynasties",
+    "editeur": "Hibou Joueur",
+    "annee": 2021,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-4",
+    "duree_partie": 85,
+    "date_ajout": "2024-05-13"
+  },
+  {
+    "jeu_id": 21,
+    "nom": "Naufragés",
+    "editeur": "Éditions Sablier",
+    "annee": 2024,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "2-5",
+    "duree_partie": 65,
+    "date_ajout": "2026-05-22"
+  },
+  {
+    "jeu_id": 43,
+    "nom": "Chemins croisés",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2006,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "1-2",
+    "duree_partie": 25,
+    "date_ajout": "2025-12-19"
+  },
+  {
+    "jeu_id": 75,
+    "nom": "La Cité engloutie",
+    "editeur": "Tours & Détours",
+    "annee": 2015,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "1-4",
+    "duree_partie": null,
+    "date_ajout": "2024-03-26"
+  },
+  {
+    "jeu_id": 104,
+    "nom": "Ensemble contre la marée",
+    "editeur": "Meeple Normand",
+    "annee": 2021,
+    "categories": [
+      "Coopératif",
+      "Famille"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "1-4",
+    "duree_partie": 55,
+    "date_ajout": "2025-12-13"
+  },
+  {
+    "jeu_id": 32,
+    "nom": "Main gagnante",
+    "editeur": "Maison Brelan",
+    "annee": 2018,
+    "categories": [
+      "Cartes",
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2023-02-02"
+  },
+  {
+    "jeu_id": 22,
+    "nom": "Le Village",
+    "editeur": "Éditions Sablier",
+    "annee": 2023,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "3-6",
+    "duree_partie": 30,
+    "date_ajout": "2026-03-24"
+  },
+  {
+    "jeu_id": 7,
+    "nom": "La Guerre des clans",
+    "editeur": "Ludiflor",
+    "annee": 2019,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-2",
+    "duree_partie": 80,
+    "date_ajout": "2019-12-10"
+  },
+  {
+    "jeu_id": 68,
+    "nom": "Pique-nique",
+    "editeur": "Maison Brelan",
+    "annee": 2010,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "3-6",
+    "duree_partie": 30,
+    "date_ajout": "2023-02-26"
+  },
+  {
+    "jeu_id": 116,
+    "nom": "La Bonne Lettre",
+    "editeur": "Tours & Détours",
+    "annee": 2017,
+    "categories": [
+      "Mots",
+      "Réflexion"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "3-8",
+    "duree_partie": 20,
+    "date_ajout": "2019-07-27"
+  },
+  {
+    "jeu_id": 44,
+    "nom": "Main dans la main",
+    "editeur": "Éditions Sablier",
+    "annee": 2020,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "1-4",
+    "duree_partie": 45,
+    "date_ajout": "2020-09-10"
+  },
+  {
+    "jeu_id": 97,
+    "nom": "La Forêt en feu",
+    "editeur": "Atelier Dédale",
+    "annee": 2018,
+    "categories": [
+      "Coopératif",
+      "Aventure"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-5",
+    "duree_partie": 35,
+    "date_ajout": "2025-09-06"
+  },
+  {
+    "jeu_id": 124,
+    "nom": "Mémo des animaux",
+    "editeur": "Kraken Jeux",
+    "annee": 2014,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2022-02-20"
+  },
+  {
+    "jeu_id": 69,
+    "nom": "Panique en cuisine",
+    "editeur": "Maison Brelan",
+    "annee": null,
+    "categories": [
+      "Ambiance",
+      "Cartes"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "3-8",
+    "duree_partie": 15,
+    "date_ajout": "2025-08-16"
+  },
+  {
+    "jeu_id": 37,
+    "nom": "Lancer de chapeaux",
+    "editeur": "Tours & Détours",
+    "annee": 2021,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 7,
+    "nb_joueurs": "3-6",
+    "duree_partie": 20,
+    "date_ajout": "2021-07-04"
+  },
+  {
+    "jeu_id": 1,
+    "nom": "Le Donjon des ombres",
+    "editeur": "Kraken Jeux",
+    "annee": 2021,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-5",
+    "duree_partie": 175,
+    "date_ajout": "2021-05-06"
+  },
+  {
+    "jeu_id": 13,
+    "nom": "Pile ou Face",
+    "editeur": "Hibou Joueur",
+    "annee": 2019,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "3-6",
+    "duree_partie": 20,
+    "date_ajout": "2019-11-03"
+  },
+  {
+    "jeu_id": 100,
+    "nom": "Le Grand Bazar",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2017,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "1-4",
+    "duree_partie": 90,
+    "date_ajout": "2025-05-22"
+  },
+  {
+    "jeu_id": 85,
+    "nom": "Les Billes d'or",
+    "editeur": "Éditions Sablier",
+    "annee": 2020,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-6",
+    "duree_partie": 10,
+    "date_ajout": "2020-04-23"
+  },
+  {
+    "jeu_id": 47,
+    "nom": "Le Dernier Phare",
+    "editeur": "Éditions Sablier",
+    "annee": 2012,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-5",
+    "duree_partie": 45,
+    "date_ajout": "2023-09-22"
+  },
+  {
+    "jeu_id": 133,
+    "nom": "Toupies royales",
+    "editeur": "Tours & Détours",
+    "annee": null,
+    "categories": [
+      "Adresse",
+      "Ambiance"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "3-6",
+    "duree_partie": 10,
+    "date_ajout": "2023-04-12"
+  },
+  {
+    "jeu_id": 129,
+    "nom": "Miroirs",
+    "editeur": "Hibou Joueur",
+    "annee": 2020,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "1-2",
+    "duree_partie": 30,
+    "date_ajout": "2026-04-29"
+  },
+  {
+    "jeu_id": 76,
+    "nom": "Les Explorateurs du jardin",
+    "editeur": "Ludiflor",
+    "annee": 2022,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-6",
+    "duree_partie": 45,
+    "date_ajout": "2023-05-15"
+  },
+  {
+    "jeu_id": 81,
+    "nom": "Le Siège",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2020,
+    "categories": [
+      "Stratégie",
+      "Gestion"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-2",
+    "duree_partie": 120,
+    "date_ajout": "2020-05-06"
+  },
+  {
+    "jeu_id": 71,
+    "nom": "Le Temple oublié",
+    "editeur": "Meeple Normand",
+    "annee": 2019,
+    "categories": [
+      "Aventure",
+      "Coopératif"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-5",
+    "duree_partie": 140,
+    "date_ajout": "2025-09-11"
+  },
+  {
+    "jeu_id": 52,
+    "nom": "Sudoku géant",
+    "editeur": "Meeple Normand",
+    "annee": 2020,
+    "categories": [
+      "Réflexion",
+      "Famille"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "1-2",
+    "duree_partie": null,
+    "date_ajout": "2024-07-04"
+  },
+  {
+    "jeu_id": 110,
+    "nom": "Domaine royal",
+    "editeur": "Meeple Normand",
+    "annee": 2007,
+    "categories": [
+      "Gestion",
+      "Stratégie"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "1-4",
+    "duree_partie": 105,
+    "date_ajout": "2024-04-05"
+  },
+  {
+    "jeu_id": 137,
+    "nom": "Territoires",
+    "editeur": "Tours & Détours",
+    "annee": 2020,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-5",
+    "duree_partie": 110,
+    "date_ajout": "2021-06-16"
+  },
+  {
+    "jeu_id": 23,
+    "nom": "Anagrammes",
+    "editeur": "Maison Brelan",
+    "annee": 2024,
+    "categories": [
+      "Mots",
+      "Réflexion"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-6",
+    "duree_partie": 20,
+    "date_ajout": "2024-06-23"
+  },
+  {
+    "jeu_id": 80,
+    "nom": "Hexagones",
+    "editeur": "Meeple Normand",
+    "annee": 2015,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "1-1",
+    "duree_partie": 40,
+    "date_ajout": "2023-10-31"
+  },
+  {
+    "jeu_id": 61,
+    "nom": "Fermes de Normandie",
+    "editeur": "Hibou Joueur",
+    "annee": 2015,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "1-4",
+    "duree_partie": 120,
+    "date_ajout": "2019-09-26"
+  },
+  {
+    "jeu_id": 144,
+    "nom": "Trèfle à quatre",
+    "editeur": "Tours & Détours",
+    "annee": 2019,
+    "categories": [
+      "Cartes"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2019-10-25"
+  },
+  {
+    "jeu_id": 103,
+    "nom": "Alibi",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2024,
+    "categories": [
+      "Déduction",
+      "Ambiance"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-6",
+    "duree_partie": 75,
+    "date_ajout": "2025-03-23"
+  },
+  {
+    "jeu_id": 14,
+    "nom": "Alignement",
+    "editeur": "Ludiflor",
+    "annee": 2019,
+    "categories": [
+      "Réflexion",
+      "Mots"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "1-1",
+    "duree_partie": 15,
+    "date_ajout": "2022-01-16"
+  },
+  {
+    "jeu_id": 3,
+    "nom": "Opération Sauvetage",
+    "editeur": "Hibou Joueur",
+    "annee": 2023,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-5",
+    "duree_partie": 45,
+    "date_ajout": "2026-08-20"
+  },
+  {
+    "jeu_id": 120,
+    "nom": "Enquête au château",
+    "editeur": "Ludiflor",
+    "annee": 2014,
+    "categories": [
+      "Enquête",
+      "Coopératif"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "3-6",
+    "duree_partie": 60,
+    "date_ajout": "2021-04-18"
+  },
+  {
+    "jeu_id": 147,
+    "nom": "abécédaire",
+    "editeur": "Hibou Joueur",
+    "annee": 2019,
+    "categories": [
+      "Mots"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-6",
+    "duree_partie": 25,
+    "date_ajout": "2024-11-14"
+  },
+  {
+    "jeu_id": 28,
+    "nom": "Chut, ça tourne !",
+    "editeur": "Atelier Dédale",
+    "annee": 2019,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "3-8",
+    "duree_partie": 20,
+    "date_ajout": "2019-03-09"
+  },
+  {
+    "jeu_id": 24,
+    "nom": "Qui a volé la Joconde ?",
+    "editeur": "Ludiflor",
+    "annee": 2018,
+    "categories": [
+      "Enquête"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "3-6",
+    "duree_partie": 35,
+    "date_ajout": "2026-08-26"
+  },
+  {
+    "jeu_id": 141,
+    "nom": "Horizon 2140",
+    "editeur": "Maison Brelan",
+    "annee": 2019,
+    "categories": [
+      "Stratégie",
+      "Gestion"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-5",
+    "duree_partie": 130,
+    "date_ajout": "2024-11-13"
+  },
+  {
+    "jeu_id": 113,
+    "nom": "Pêche aux canards",
+    "editeur": "Atelier Dédale",
+    "annee": 2024,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-4",
+    "duree_partie": 15,
+    "date_ajout": "2024-12-19"
+  },
+  {
+    "jeu_id": 136,
+    "nom": "Les Engrenages",
+    "editeur": "Éditions Sablier",
+    "annee": 2019,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "1-1",
+    "duree_partie": 35,
+    "date_ajout": "2019-11-25"
+  },
+  {
+    "jeu_id": 11,
+    "nom": "Trois secondes chrono",
+    "editeur": "Éditions Sablier",
+    "annee": 2021,
+    "categories": [
+      "Ambiance"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "4-10",
+    "duree_partie": 25,
+    "date_ajout": "2021-03-17"
+  },
+  {
+    "jeu_id": 42,
+    "nom": "Le Code secret",
+    "editeur": "Tours & Détours",
+    "annee": 2013,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "3-6",
+    "duree_partie": 45,
+    "date_ajout": "2023-03-14"
+  },
+  {
+    "jeu_id": 84,
+    "nom": "Caravanes",
+    "editeur": "Hibou Joueur",
+    "annee": 2011,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-4",
+    "duree_partie": null,
+    "date_ajout": "2023-12-04"
+  },
+  {
+    "jeu_id": 101,
+    "nom": "La Ruée vers l'or",
+    "editeur": "Atelier Dédale",
+    "annee": 2014,
+    "categories": [
+      "Famille",
+      "Cartes"
+    ],
+    "age_min": 7,
+    "nb_joueurs": "3-6",
+    "duree_partie": 35,
+    "date_ajout": "2020-04-27"
+  },
+  {
+    "jeu_id": 35,
+    "nom": "Généraux",
+    "editeur": "Tours & Détours",
+    "annee": 2026,
+    "categories": [
+      "Stratégie",
+      "Gestion"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-4",
+    "duree_partie": 115,
+    "date_ajout": "2026-07-22"
+  },
+  {
+    "jeu_id": 107,
+    "nom": "Cache-cache",
+    "editeur": "Maison Brelan",
+    "annee": 2024,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-4",
+    "duree_partie": 15,
+    "date_ajout": "2025-11-07"
+  },
+  {
+    "jeu_id": 109,
+    "nom": "Les Gardiens du verger",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2021,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "1-4",
+    "duree_partie": 35,
+    "date_ajout": "2022-11-14"
+  },
+  {
+    "jeu_id": 45,
+    "nom": "Le Passage du Nord",
+    "editeur": "Maison Brelan",
+    "annee": 2020,
+    "categories": [
+      "Aventure",
+      "Coopératif"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "1-4",
+    "duree_partie": 95,
+    "date_ajout": "2020-08-19"
+  },
+  {
+    "jeu_id": 77,
+    "nom": "Le Traître",
+    "editeur": "Tours & Détours",
+    "annee": 2025,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-6",
+    "duree_partie": 50,
+    "date_ajout": "2026-07-20"
+  },
+  {
+    "jeu_id": 17,
+    "nom": "Sept familles du port",
+    "editeur": "Ludiflor",
+    "annee": 2017,
+    "categories": [
+      "Cartes",
+      "Famille"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-6",
+    "duree_partie": 20,
+    "date_ajout": "2023-11-01"
+  },
+  {
+    "jeu_id": 112,
+    "nom": "Sommets",
+    "editeur": "Meeple Normand",
+    "annee": 2026,
+    "categories": [
+      "Aventure",
+      "Coopératif"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-5",
+    "duree_partie": 60,
+    "date_ajout": "2026-02-10"
+  },
+  {
+    "jeu_id": 140,
+    "nom": "La Bataille des rois",
+    "editeur": "Éditions Sablier",
+    "annee": 2021,
+    "categories": [
+      "Jeu de cartes",
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-4",
+    "duree_partie": 35,
+    "date_ajout": "2022-05-09"
+  },
+  {
+    "jeu_id": 132,
+    "nom": "Le Valet malin",
+    "editeur": "Atelier Dédale",
+    "annee": 2020,
+    "categories": [
+      "Jeu de cartes"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "3-6",
+    "duree_partie": 30,
+    "date_ajout": "2026-09-04"
+  },
+  {
+    "jeu_id": 105,
+    "nom": "Les Pompiers du ciel",
+    "editeur": "Ludiflor",
+    "annee": 2019,
+    "categories": [
+      "Coopératif",
+      "Aventure"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-5",
+    "duree_partie": 55,
+    "date_ajout": "2019-10-01"
+  },
+  {
+    "jeu_id": 90,
+    "nom": "Terre inconnue",
+    "editeur": "Petit Pion",
+    "annee": 2018,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "1-4",
+    "duree_partie": 170,
+    "date_ajout": "2019-04-11"
+  },
+  {
+    "jeu_id": 46,
+    "nom": "Le Grand Saut",
+    "editeur": "Hibou Joueur",
+    "annee": 2019,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "3-6",
+    "duree_partie": 25,
+    "date_ajout": "2019-10-06"
+  },
+  {
+    "jeu_id": 9,
+    "nom": "Mon beau sapin",
+    "editeur": "Hibou Joueur",
+    "annee": 2013,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 7,
+    "nb_joueurs": "2-6",
+    "duree_partie": 35,
+    "date_ajout": "2022-07-31"
+  },
+  {
+    "jeu_id": 16,
+    "nom": "Syllabes",
+    "editeur": "Meeple Normand",
+    "annee": 2026,
+    "categories": [
+      "Mots",
+      "Réflexion"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "3-8",
+    "duree_partie": 25,
+    "date_ajout": "2026-08-15"
+  },
+  {
+    "jeu_id": 125,
+    "nom": "Vignobles",
+    "editeur": "Ludiflor",
+    "annee": 2026,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-4",
+    "duree_partie": 105,
+    "date_ajout": "2026-10-11"
+  },
+  {
+    "jeu_id": 67,
+    "nom": "Pichenette",
+    "editeur": "Tours & Détours",
+    "annee": 2013,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-4",
+    "duree_partie": 10,
+    "date_ajout": "2022-10-11"
+  },
+  {
+    "jeu_id": 58,
+    "nom": "Bla-Bla Bingo",
+    "editeur": "Petit Pion",
+    "annee": 2020,
+    "categories": [
+      "Ambiance",
+      "Cartes"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "3-8",
+    "duree_partie": 15,
+    "date_ajout": "2024-07-29"
+  },
+  {
+    "jeu_id": 56,
+    "nom": "Le Pont des Lumières",
+    "editeur": "Éditions Sablier",
+    "annee": 2011,
+    "categories": [
+      "Réflexion",
+      "Mots"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "1-1",
+    "duree_partie": 20,
+    "date_ajout": "2025-01-01"
+  },
+  {
+    "jeu_id": 51,
+    "nom": "Les Couleurs du vent",
+    "editeur": "Kraken Jeux",
+    "annee": 2013,
+    "categories": [
+      "Cartes"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-6",
+    "duree_partie": 15,
+    "date_ajout": "2020-06-14"
+  },
+  {
+    "jeu_id": 131,
+    "nom": "Le Marché de Provence",
+    "editeur": "Les Jeux du Phare",
+    "annee": null,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 6,
+    "nb_joueurs": "2-6",
+    "duree_partie": 30,
+    "date_ajout": "2022-11-29"
+  },
+  {
+    "jeu_id": 87,
+    "nom": "Bonne nuit Hibou",
+    "editeur": "Tours & Détours",
+    "annee": 2013,
+    "categories": [
+      "Enfants",
+      "Adresse"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "1-4",
+    "duree_partie": 15,
+    "date_ajout": "2024-02-12"
+  },
+  {
+    "jeu_id": 49,
+    "nom": "Défausse",
+    "editeur": "Kraken Jeux",
+    "annee": 2025,
+    "categories": [
+      "Cartes"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "2-6",
+    "duree_partie": 30,
+    "date_ajout": "2025-03-03"
+  },
+  {
+    "jeu_id": 89,
+    "nom": "Indices",
+    "editeur": "Petit Pion",
+    "annee": 2024,
+    "categories": [
+      "Déduction",
+      "Ambiance"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-6",
+    "duree_partie": 65,
+    "date_ajout": "2026-04-09"
+  },
+  {
+    "jeu_id": 2,
+    "nom": "Les Moulins",
+    "editeur": "Éditions Sablier",
+    "annee": 2022,
+    "categories": [
+      "Gestion",
+      "Stratégie"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-4",
+    "duree_partie": 80,
+    "date_ajout": "2022-03-04"
+  },
+  {
+    "jeu_id": 33,
+    "nom": "Le Dico fou",
+    "editeur": "Éditions Sablier",
+    "annee": 2022,
+    "categories": [
+      "Mots"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "3-8",
+    "duree_partie": 25,
+    "date_ajout": "2022-11-07"
+  },
+  {
+    "jeu_id": 60,
+    "nom": "Mots en cascade",
+    "editeur": "Kraken Jeux",
+    "annee": 2013,
+    "categories": [
+      "Mots"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-6",
+    "duree_partie": 20,
+    "date_ajout": "2025-05-19"
+  },
+  {
+    "jeu_id": 142,
+    "nom": "Forteresse",
+    "editeur": "Maison Brelan",
+    "annee": 2018,
+    "categories": [
+      "Stratégie"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-4",
+    "duree_partie": 90,
+    "date_ajout": "2022-05-16"
+  },
+  {
+    "jeu_id": 114,
+    "nom": "Marchands de sel",
+    "editeur": "Tours & Détours",
+    "annee": 2023,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-4",
+    "duree_partie": 65,
+    "date_ajout": "2025-06-05"
+  },
+  {
+    "jeu_id": 64,
+    "nom": "Mots croisés express",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2021,
+    "categories": [
+      "Mots",
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-6",
+    "duree_partie": 25,
+    "date_ajout": "2024-12-15"
+  },
+  {
+    "jeu_id": 27,
+    "nom": "Catapultes",
+    "editeur": "Petit Pion",
+    "annee": 2019,
+    "categories": [
+      "Adresse",
+      "Ambiance"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-6",
+    "duree_partie": 15,
+    "date_ajout": "2019-04-08"
+  },
+  {
+    "jeu_id": 36,
+    "nom": "Les Héritiers de Morgane",
+    "editeur": "Petit Pion",
+    "annee": 2023,
+    "categories": [
+      "Aventure",
+      "Coopératif"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-5",
+    "duree_partie": 105,
+    "date_ajout": "2023-10-24"
+  },
+  {
+    "jeu_id": 83,
+    "nom": "Coccinelles",
+    "editeur": "Petit Pion",
+    "annee": 2008,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-6",
+    "duree_partie": 10,
+    "date_ajout": "2024-09-29"
+  },
+  {
+    "jeu_id": 94,
+    "nom": "Le Fleuve en crue",
+    "editeur": "Hibou Joueur",
+    "annee": 2019,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-5",
+    "duree_partie": 50,
+    "date_ajout": "2019-09-26"
+  },
+  {
+    "jeu_id": 34,
+    "nom": "Casse-tête chinois",
+    "editeur": "Kraken Jeux",
+    "annee": 2021,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "1-1",
+    "duree_partie": 25,
+    "date_ajout": "2022-06-15"
+  },
+  {
+    "jeu_id": 12,
+    "nom": "Lettre à lettre",
+    "editeur": "Maison Brelan",
+    "annee": 2023,
+    "categories": [
+      "Mots"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "3-8",
+    "duree_partie": 20,
+    "date_ajout": "2025-07-13"
+  },
+  {
+    "jeu_id": 102,
+    "nom": "Tire-bouchons",
+    "editeur": "Kraken Jeux",
+    "annee": 2016,
+    "categories": [
+      "Adresse"
+    ],
+    "age_min": 5,
+    "nb_joueurs": "2-4",
+    "duree_partie": 15,
+    "date_ajout": "2025-10-05"
+  },
+  {
+    "jeu_id": 40,
+    "nom": "Cartes sur table",
+    "editeur": "Petit Pion",
+    "annee": 2012,
+    "categories": [
+      "Cartes",
+      "Ambiance"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-6",
+    "duree_partie": 25,
+    "date_ajout": "2024-08-28"
+  },
+  {
+    "jeu_id": 18,
+    "nom": "Tête à tête",
+    "editeur": "Maison Brelan",
+    "annee": 2006,
+    "categories": [
+      "Ambiance",
+      "Mots"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "3-8",
+    "duree_partie": 30,
+    "date_ajout": "2022-07-20"
+  },
+  {
+    "jeu_id": 143,
+    "nom": "Cirque Pirouette",
+    "editeur": "Kraken Jeux",
+    "annee": 2020,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-4",
+    "duree_partie": 35,
+    "date_ajout": "2020-08-04"
+  },
+  {
+    "jeu_id": 135,
+    "nom": "Escargots pressés",
+    "editeur": "Tours & Détours",
+    "annee": 2021,
+    "categories": [
+      "Enfants",
+      "Coopératif"
+    ],
+    "age_min": 3,
+    "nb_joueurs": "1-4",
+    "duree_partie": 10,
+    "date_ajout": "2021-12-21"
+  },
+  {
+    "jeu_id": 115,
+    "nom": "Le Manoir Blackwood",
+    "editeur": "Atelier Dédale",
+    "annee": 2019,
+    "categories": [
+      "Déduction",
+      "Coopératif"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "3-6",
+    "duree_partie": 40,
+    "date_ajout": "2019-05-12"
+  },
+  {
+    "jeu_id": 55,
+    "nom": "Rami des îles",
+    "editeur": "Éditions Sablier",
+    "annee": null,
+    "categories": [
+      "Cartes",
+      "Ambiance"
+    ],
+    "age_min": 9,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2025-03-24"
+  },
+  {
+    "jeu_id": 118,
+    "nom": "Mission Lune",
+    "editeur": "Hibou Joueur",
+    "annee": 2022,
+    "categories": [
+      "Coopératif"
+    ],
+    "age_min": 14,
+    "nb_joueurs": "2-5",
+    "duree_partie": 60,
+    "date_ajout": "2022-12-11"
+  },
+  {
+    "jeu_id": 15,
+    "nom": "La Boussole d'or",
+    "editeur": "Maison Brelan",
+    "annee": 2022,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-5",
+    "duree_partie": null,
+    "date_ajout": "2024-04-10"
+  },
+  {
+    "jeu_id": 88,
+    "nom": "Train de nuit",
+    "editeur": "Kraken Jeux",
+    "annee": 2020,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-6",
+    "duree_partie": 40,
+    "date_ajout": "2020-07-15"
+  },
+  {
+    "jeu_id": 54,
+    "nom": "Labyrinthe de verre",
+    "editeur": "Atelier Dédale",
+    "annee": 2016,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "1-1",
+    "duree_partie": 10,
+    "date_ajout": "2026-01-20"
+  },
+  {
+    "jeu_id": 82,
+    "nom": "La Grande Parade",
+    "editeur": "Tours & Détours",
+    "annee": 2025,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 7,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2025-10-21"
+  },
+  {
+    "jeu_id": 79,
+    "nom": "Couleurs et formes",
+    "editeur": "Les Jeux du Phare",
+    "annee": 2019,
+    "categories": [
+      "Enfants"
+    ],
+    "age_min": 4,
+    "nb_joueurs": "2-4",
+    "duree_partie": 20,
+    "date_ajout": "2020-12-04"
+  },
+  {
+    "jeu_id": 74,
+    "nom": "Expédition Sirius",
+    "editeur": "Maison Brelan",
+    "annee": 2018,
+    "categories": [
+      "Aventure",
+      "Coopératif"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "2-5",
+    "duree_partie": 175,
+    "date_ajout": "2025-03-06"
+  },
+  {
+    "jeu_id": 91,
+    "nom": "Mystère à l'opéra",
+    "editeur": "Kraken Jeux",
+    "annee": 2019,
+    "categories": [
+      "Déduction"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "2-6",
+    "duree_partie": 30,
+    "date_ajout": "2022-11-15"
+  },
+  {
+    "jeu_id": 63,
+    "nom": "Dragons et chevaliers",
+    "editeur": "Petit Pion",
+    "annee": 2022,
+    "categories": [
+      "Aventure"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-5",
+    "duree_partie": 70,
+    "date_ajout": "2025-12-07"
+  },
+  {
+    "jeu_id": 78,
+    "nom": "Paquet surprise",
+    "editeur": "Maison Brelan",
+    "annee": 2015,
+    "categories": [
+      "Cartes",
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "2-6",
+    "duree_partie": null,
+    "date_ajout": "2026-10-15"
+  },
+  {
+    "jeu_id": 41,
+    "nom": "Récoltes",
+    "editeur": "Atelier Dédale",
+    "annee": 2019,
+    "categories": [
+      "Gestion",
+      "Stratégie"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "1-4",
+    "duree_partie": 90,
+    "date_ajout": "2019-10-08"
+  },
+  {
+    "jeu_id": 19,
+    "nom": "Vacances à la mer",
+    "editeur": "Ludiflor",
+    "annee": 2013,
+    "categories": [
+      "Famille"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "3-6",
+    "duree_partie": 35,
+    "date_ajout": "2020-07-25"
+  },
+  {
+    "jeu_id": 108,
+    "nom": "La Boîte à secrets",
+    "editeur": "Maison Brelan",
+    "annee": 2023,
+    "categories": [
+      "Ambiance",
+      "Cartes"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "4-12",
+    "duree_partie": 30,
+    "date_ajout": "2023-04-16"
+  },
+  {
+    "jeu_id": 29,
+    "nom": "Le Mot juste",
+    "editeur": "Atelier Dédale",
+    "annee": 2011,
+    "categories": [
+      "Mots",
+      "Ambiance"
+    ],
+    "age_min": 11,
+    "nb_joueurs": "3-8",
+    "duree_partie": 25,
+    "date_ajout": "2026-05-07"
+  },
+  {
+    "jeu_id": 31,
+    "nom": "Port franc",
+    "editeur": "Kraken Jeux",
+    "annee": 2013,
+    "categories": [
+      "Gestion"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "1-4",
+    "duree_partie": 80,
+    "date_ajout": "2021-09-11"
+  },
+  {
+    "jeu_id": 38,
+    "nom": "Comptoirs des Indes",
+    "editeur": "Atelier Dédale",
+    "annee": 2021,
+    "categories": [
+      "Gestion",
+      "Stratégie"
+    ],
+    "age_min": 12,
+    "nb_joueurs": "1-4",
+    "duree_partie": 105,
+    "date_ajout": "2021-01-28"
+  },
+  {
+    "jeu_id": 72,
+    "nom": "Logique pure",
+    "editeur": "Petit Pion",
+    "annee": 2019,
+    "categories": [
+      "Réflexion",
+      "Mots"
+    ],
+    "age_min": 13,
+    "nb_joueurs": "1-2",
+    "duree_partie": 20,
+    "date_ajout": "2026-01-19"
+  },
+  {
+    "jeu_id": 117,
+    "nom": "Brise-glace",
+    "editeur": "Hibou Joueur",
+    "annee": 2009,
+    "categories": [
+      "Coopératif",
+      "Famille"
+    ],
+    "age_min": 8,
+    "nb_joueurs": "2-5",
+    "duree_partie": 45,
+    "date_ajout": "2020-02-06"
+  },
+  {
+    "jeu_id": 30,
+    "nom": "Tangram royal",
+    "editeur": "Maison Brelan",
+    "annee": 2024,
+    "categories": [
+      "Réflexion"
+    ],
+    "age_min": 10,
+    "nb_joueurs": "1-1",
+    "duree_partie": 10,
+    "date_ajout": "2026-08-16"
+  }
+]
